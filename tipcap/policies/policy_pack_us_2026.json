@@ -1,7 +1,7 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "tax_year": 2026,
-  "pack_version": 2026112103,
+  "pack_version": 2026113001,
   "published_at": "2026-11-21T00:00:00Z",
   "public_audit_url": "https://wee91681-ops.github.io/tipcap/policies/policy_pack_us_2026.json",
   "changelog_fixed_ids": [
@@ -15,7 +15,7 @@
     "CONSERVATIVE-STATE-CONFORMITY"
   ],
   "federal": {
-    "citation": "IRS IR-2025-103 / Rev. Proc. 2025-32 / T.D. 10044 / Ann. 2026-11",
+    "citation": "IRS IR-2025-103 / Rev. Proc. 2025-32 / T.D. 10044 / Ann. 2026-11 / Notice 2026-10 / 2026 Form 1040-ES / Pub 505",
     "rule_confidence": "final",
     "standard_deduction_cents": {
       "single": 1610000,
@@ -171,7 +171,15 @@
         "mfs": 0
       },
       "premium_multiplier_bps": 5000,
-      "sunset_year": 2028
+      "sunset_year": 2028,
+      "ssn_required": true,
+      "phaseout_threshold_cents": {
+        "single": 15000000,
+        "mfj": 30000000,
+        "hoh": 15000000
+      },
+      "phaseout_step_income_cents": 100000,
+      "phaseout_reduction_per_step_cents": 10000
     },
     "pub531_monthly_tip_threshold_cents": 2000,
     "fica_employee_rate_bps": 765,
@@ -188,7 +196,96 @@
         "end_date": "2026-12-31",
         "rate_mills": 760
       }
-    ]
+    ],
+    "sec163h_car_loan_interest": {
+      "cap_scope": "per_return",
+      "max_deduction_cents": {
+        "single": 1000000,
+        "mfj": 1000000,
+        "hoh": 1000000,
+        "mfs": 1000000
+      },
+      "phaseout_threshold_cents": {
+        "single": 10000000,
+        "mfj": 20000000,
+        "hoh": 10000000,
+        "mfs": 10000000
+      },
+      "phaseout_step_income_cents": 100000,
+      "phaseout_reduction_per_step_cents": 20000,
+      "min_loan_origination_date": "2025-01-01",
+      "requires_new_us_assembled_vehicle": true,
+      "requires_expected_personal_use_over_50_pct": true,
+      "max_gvwr_lbs": 13999,
+      "excludes_used_and_leased": true,
+      "requires_vin_reporting": true,
+      "information_return_form": "1098-VLI",
+      "information_return_threshold_cents": 60000,
+      "sunset_year": 2028
+    },
+    "qbi_sec199a": {
+      "permanent": true,
+      "rate_bps": 2000,
+      "min_active_qbi_for_floor_cents": 100000,
+      "min_deduction_floor_cents": 40000,
+      "phasein_range_cents": {
+        "single": 7500000,
+        "mfj": 15000000,
+        "hoh": 7500000,
+        "mfs": 7500000
+      },
+      "excludes_sec224_deducted_tips": true
+    },
+    "vehicle_rules": {
+      "standard_mileage_depreciation_component_mills": 350,
+      "fleet_disqualification_min_simultaneous_vehicles": 5,
+      "luxury_auto_year1_depreciation_cap_cents": 1230000,
+      "luxury_auto_year1_bonus_depreciation_cap_cents": 2030000,
+      "bonus_and_sec179_min_business_use_bps": 5000,
+      "schedule_c_vehicle_loan_interest_line": "16b"
+    },
+    "info_return_rules": {
+      "form_1099_nec_threshold_cents": 200000,
+      "form_1099_misc_threshold_cents": 200000,
+      "form_1099_k_threshold_cents": 2000000,
+      "form_1099_k_min_transactions": 200,
+      "form_1098_vli_threshold_cents": 60000,
+      "box_map": {
+        "w2": {
+          "wages": "1",
+          "federal_withholding": "2",
+          "social_security_tips": "7",
+          "allocated_tips": "8",
+          "qualified_tips": "12_TP",
+          "qualified_overtime": "12_TT",
+          "ttoc_code": "14b"
+        },
+        "1099_nec": {
+          "nonemployee_compensation": "1a",
+          "qualified_tips": "1b",
+          "ttoc_code": "1c",
+          "qualified_overtime": "1d",
+          "federal_withholding": "4"
+        },
+        "1099_k": {
+          "gross_amount": "1a",
+          "qualified_tips": "1c",
+          "ttoc_code": "1d",
+          "federal_withholding": "4"
+        },
+        "1099_misc": {
+          "qualified_tips": "13a",
+          "ttoc_code": "13b",
+          "qualified_overtime": "14",
+          "federal_withholding": "4"
+        },
+        "1098_vli": {
+          "vehicle_loan_interest": "1",
+          "vin": "2d",
+          "origination_date": "3a"
+        }
+      }
+    }
   },
   "states": {
     "US_FED": {
@@ -210,7 +307,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "AL": {
       "rule_id": "US-AL-2026-V3",
@@ -231,7 +329,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": true
     },
     "AK": {
       "rule_id": "US-AK-2026-V3",
@@ -259,7 +358,8 @@
           "min_cash_wage_cents": 1400,
           "max_tip_credit_cents": 0
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "AZ": {
       "rule_id": "US-AZ-2026-V3",
@@ -280,7 +380,8 @@
           "min_cash_wage_cents": 1215,
           "max_tip_credit_cents": 300
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "AR": {
       "rule_id": "US-AR-2026-V3",
@@ -301,7 +402,8 @@
           "min_cash_wage_cents": 263,
           "max_tip_credit_cents": 837
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": true
     },
     "CA": {
       "rule_id": "US-CA-2026-V3",
@@ -365,7 +467,8 @@
             }
           ]
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": true
     },
     "CO": {
       "rule_id": "US-CO-2026-V3",
@@ -400,7 +503,8 @@
             }
           ]
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": false
     },
     "CT": {
       "rule_id": "US-CT-2026-V3",
@@ -429,7 +533,8 @@
           "max_tip_credit_cents": 871,
           "wage_model": "tip_credit_allowed"
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": false
     },
     "DE": {
       "rule_id": "US-DE-2026-V3",
@@ -451,7 +556,8 @@
           "max_tip_credit_cents": 1277
         }
       ],
-      "card_fee_statute": "19 Del. C. § 902(c)"
+      "card_fee_statute": "19 Del. C. § 902(c)",
+      "allows_w2_unreimbursed_expense": false
     },
     "DC": {
       "rule_id": "US-DC-2026-V3",
@@ -479,7 +585,8 @@
           "min_cash_wage_cents": 1030,
           "max_tip_credit_cents": 810
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "FL": {
       "rule_id": "US-FL-2026-V3",
@@ -507,7 +614,8 @@
           "min_cash_wage_cents": 1198,
           "max_tip_credit_cents": 302
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "GA": {
       "rule_id": "US-GA-2026-V3",
@@ -529,7 +637,8 @@
           "max_tip_credit_cents": 512
         }
       ],
-      "state_conformity_cap_cents": 175000
+      "state_conformity_cap_cents": 175000,
+      "allows_w2_unreimbursed_expense": false
     },
     "HI": {
       "rule_id": "US-HI-2026-V3",
@@ -550,7 +659,8 @@
           "min_cash_wage_cents": 1475,
           "max_tip_credit_cents": 125
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": true
     },
     "ID": {
       "rule_id": "US-ID-2026-V3",
@@ -571,7 +681,8 @@
           "min_cash_wage_cents": 335,
           "max_tip_credit_cents": 390
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "IL": {
       "rule_id": "US-IL-2026-V3",
@@ -614,7 +725,8 @@
             }
           ]
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": false
     },
     "IN": {
       "rule_id": "US-IN-2026-V3",
@@ -635,7 +747,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "IA": {
       "rule_id": "US-IA-2026-V3",
@@ -656,7 +769,8 @@
           "min_cash_wage_cents": 435,
           "max_tip_credit_cents": 290
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "KS": {
       "rule_id": "US-KS-2026-V3",
@@ -677,7 +791,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "KY": {
       "rule_id": "US-KY-2026-V3",
@@ -698,7 +813,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "LA": {
       "rule_id": "US-LA-2026-V3",
@@ -719,7 +835,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "ME": {
       "rule_id": "US-ME-2026-V3",
@@ -741,7 +858,8 @@
           "max_tip_credit_cents": 755
         }
       ],
-      "card_fee_statute": "26 M.R.S. § 664(2)"
+      "card_fee_statute": "26 M.R.S. § 664(2)",
+      "allows_w2_unreimbursed_expense": false
     },
     "MD": {
       "rule_id": "US-MD-2026-V3",
@@ -762,7 +880,8 @@
           "min_cash_wage_cents": 363,
           "max_tip_credit_cents": 1137
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "MA": {
       "rule_id": "US-MA-2026-V3",
@@ -784,7 +903,8 @@
           "max_tip_credit_cents": 825
         }
       ],
-      "card_fee_statute": "M.G.L. c. 149 § 152A"
+      "card_fee_statute": "M.G.L. c. 149 § 152A",
+      "allows_w2_unreimbursed_expense": false
     },
     "MI": {
       "rule_id": "US-MI-2026-V3",
@@ -805,7 +925,8 @@
           "min_cash_wage_cents": 549,
           "max_tip_credit_cents": 824
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "MN": {
       "rule_id": "US-MN-2026-V3",
@@ -827,7 +948,8 @@
           "max_tip_credit_cents": 0
         }
       ],
-      "card_fee_statute": "Minn. Stat. § 177.24, Subd. 3a(b)"
+      "card_fee_statute": "Minn. Stat. § 177.24, Subd. 3a(b)",
+      "allows_w2_unreimbursed_expense": true
     },
     "MS": {
       "rule_id": "US-MS-2026-V3",
@@ -848,7 +970,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "MO": {
       "rule_id": "US-MO-2026-V3",
@@ -869,7 +992,8 @@
           "min_cash_wage_cents": 750,
           "max_tip_credit_cents": 750
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "MT": {
       "rule_id": "US-MT-2026-V3",
@@ -890,7 +1014,8 @@
           "min_cash_wage_cents": 1085,
           "max_tip_credit_cents": 0
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "NE": {
       "rule_id": "US-NE-2026-V3",
@@ -911,7 +1036,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 1287
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "NV": {
       "rule_id": "US-NV-2026-V3",
@@ -932,7 +1058,8 @@
           "min_cash_wage_cents": 1200,
           "max_tip_credit_cents": 0
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "NH": {
       "rule_id": "US-NH-2026-V3",
@@ -953,7 +1080,8 @@
           "min_cash_wage_cents": 327,
           "max_tip_credit_cents": 398
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "NJ": {
       "rule_id": "US-NJ-2026-V3",
@@ -975,7 +1103,8 @@
           "max_tip_credit_cents": 987
         }
       ],
-      "card_fee_statute": "N.J.A.C. § 12:56-3.5(g)"
+      "card_fee_statute": "N.J.A.C. § 12:56-3.5(g)",
+      "allows_w2_unreimbursed_expense": false
     },
     "NM": {
       "rule_id": "US-NM-2026-V3",
@@ -996,7 +1125,8 @@
           "min_cash_wage_cents": 300,
           "max_tip_credit_cents": 900
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "NY": {
       "rule_id": "US-NY-2026-V3",
@@ -1138,7 +1268,8 @@
             }
           }
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": true
     },
     "NC": {
       "rule_id": "US-NC-2026-V3",
@@ -1159,7 +1290,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "ND": {
       "rule_id": "US-ND-2026-V3",
@@ -1180,7 +1312,8 @@
           "min_cash_wage_cents": 486,
           "max_tip_credit_cents": 239
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "OH": {
       "rule_id": "US-OH-2026-V3",
@@ -1201,7 +1334,8 @@
           "min_cash_wage_cents": 550,
           "max_tip_credit_cents": 550
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "OK": {
       "rule_id": "US-OK-2026-V3",
@@ -1222,7 +1356,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "OR": {
       "rule_id": "US-OR-2026-V3",
@@ -1269,7 +1404,8 @@
             }
           ]
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": false
     },
     "PA": {
       "rule_id": "US-PA-2026-V3",
@@ -1290,7 +1426,8 @@
           "min_cash_wage_cents": 283,
           "max_tip_credit_cents": 442
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": true
     },
     "RI": {
       "rule_id": "US-RI-2026-V3",
@@ -1311,7 +1448,8 @@
           "min_cash_wage_cents": 389,
           "max_tip_credit_cents": 1211
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "SC": {
       "rule_id": "US-SC-2026-V3",
@@ -1332,7 +1470,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "SD": {
       "rule_id": "US-SD-2026-V3",
@@ -1353,7 +1492,8 @@
           "min_cash_wage_cents": 593,
           "max_tip_credit_cents": 592
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "TN": {
       "rule_id": "US-TN-2026-V3",
@@ -1374,7 +1514,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "TX": {
       "rule_id": "US-TX-2026-V3",
@@ -1395,7 +1536,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "UT": {
       "rule_id": "US-UT-2026-V3",
@@ -1416,7 +1558,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "VT": {
       "rule_id": "US-VT-2026-V3",
@@ -1437,7 +1580,8 @@
           "min_cash_wage_cents": 721,
           "max_tip_credit_cents": 721
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "VA": {
       "rule_id": "US-VA-2026-V3",
@@ -1458,7 +1602,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 1064
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "WA": {
       "rule_id": "US-WA-2026-V3",
@@ -1494,7 +1639,8 @@
             }
           ]
         }
-      }
+      },
+      "allows_w2_unreimbursed_expense": false
     },
     "WV": {
       "rule_id": "US-WV-2026-V3",
@@ -1515,7 +1661,8 @@
           "min_cash_wage_cents": 262,
           "max_tip_credit_cents": 613
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "WI": {
       "rule_id": "US-WI-2026-V3",
@@ -1536,7 +1683,8 @@
           "min_cash_wage_cents": 233,
           "max_tip_credit_cents": 492
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     },
     "WY": {
       "rule_id": "US-WY-2026-V3",
@@ -1557,7 +1705,8 @@
           "min_cash_wage_cents": 213,
           "max_tip_credit_cents": 512
         }
-      ]
+      ],
+      "allows_w2_unreimbursed_expense": false
     }
   }
 }
