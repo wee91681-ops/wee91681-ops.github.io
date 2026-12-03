@@ -926,11 +926,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "parking_tolls",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -964,11 +964,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "fuel_parking",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1002,10 +1002,10 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1039,10 +1039,10 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1076,10 +1076,10 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1113,10 +1113,10 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1150,11 +1150,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "supplies",
       "electronics",
       "operating",
-      "marketing"
+      "marketing",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1188,10 +1188,10 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "supplies",
       "electronics",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -1225,11 +1225,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "parking_tolls",
       "car_insurance",
       "car_maintenance",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -2300,11 +2300,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "parking_tolls",
       "mobile_phone",
       "in_car_entertainment",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -2338,11 +2338,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "parking_tolls",
       "car_insurance",
       "mobile_phone",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -2376,11 +2376,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "parking_tolls",
       "mobile_phone",
       "supplies",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -2451,11 +2451,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "parking_tolls",
       "car_insurance",
       "business_travel",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {
@@ -2560,11 +2560,11 @@
     "show_shift_lead_toggle": false,
     "recommended_expenses_1099": [
       "mileage",
-      "vehicle_loan_interest",
       "car_lease",
       "parking_tolls",
       "supplies",
-      "operating"
+      "operating",
+      "vehicle_loan_interest"
     ]
   },
   {

@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "tax_year": 2027,
-  "pack_version": 2027113001,
+  "pack_version": 2027120301,
   "published_at": "2026-11-21T00:00:00Z",
   "public_audit_url": "https://wee91681-ops.github.io/tipcap/policies/policy_pack_us_2027.json",
   "changelog_fixed_ids": [
@@ -1222,7 +1222,8 @@
           }
         }
       },
-      "allows_w2_unreimbursed_expense": true
+      "allows_w2_unreimbursed_expense": true,
+      "spread_of_hours_trigger_minutes": 600
     },
     "NC": {
       "rule_id": "US-NC-2027-V3",
