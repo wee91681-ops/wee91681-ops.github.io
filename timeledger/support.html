@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>工时账本 - 技术支持</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141210;
+        --card: #1f1c19;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2e2a26;
+        --accent: #2dd4bf;
+        --accent-soft: #132a27;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 48px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 14px 0 6px;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--muted);
+    }
+    p + p { margin-top: 8px; }
+    ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+    li + li { margin-top: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .contact-box {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 15px;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">技术支持</span>
+      <h1>工时账本（TimeLedger）</h1>
+      <p class="subtitle">纯本地离线记工与工资核算工具 · 无需注册登录</p>
+    </header>
+
+    <section class="card">
+      <h2>产品简介</h2>
+      <p>工时账本是一款面向小时工、临时工、兼职及日结人群的纯本地离线记工算薪工具。所有工时记录、薪资规则与对账报表均在您的设备本地存储与计算，无需注册账号，不上传任何自有服务器。</p>
+    </section>
+
+    <section class="card">
+      <h2>常见问题（FAQ）</h2>
+
+      <h3>1. 如何记录日常工时与加班？</h3>
+      <p>打开首页点击记工入口，选择对应工作与日期，录入正班时长、加班时长、补贴或扣款后保存即可。系统会根据您设置的时薪与加班倍率自动计算当日及当月应发工资。</p>
+
+      <h3>2. 如何导出对账单和备份数据？</h3>
+      <p>所有对账单（高清长图、Excel/CSV 明细表）与 JSON 完整备份均 100% 在本机离线生成。您可在对账页面或「设置」中随时一键导出并保存至手机本地文件或相册。</p>
+
+      <h3>3. 更换设备后如何恢复已购买的会员权益？</h3>
+      <p>如您曾通过 Apple App Store 应用内购买开通会员，在重装应用或更换设备后，使用同一 Apple ID 登录系统并在应用内会员页面点击「恢复购买」即可恢复有效权益。</p>
+
+      <h3>4. 如何清空全部本地数据？</h3>
+      <p>前往应用内「设置」即可一键清空当前设备上的全部记工记录、工作配置与本地凭证数据，操作完成后数据将彻底移除。</p>
+    </section>
+
+    <section class="card">
+      <h2>联系我们</h2>
+      <p>如果您在使用过程中遇到任何问题、需要功能建议或对账导出协助，请发送邮件至以下邮箱，我们将在 1–3 个工作日内回复：</p>
+      <a class="contact-box" href="mailto:wee91681@gmail.com">wee91681@gmail.com</a>
+    </section>
+
+    <footer>
+      <p>© 2026 工时账本（TimeLedger） · <a href="privacy.html">隐私政策</a></p>
+    </footer>
+  </div>
+</body>
+</html>
